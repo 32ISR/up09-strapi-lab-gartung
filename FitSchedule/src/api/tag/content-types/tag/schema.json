@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tags",
+  "info": {
+    "singularName": "tag",
+    "pluralName": "tags",
+    "displayName": "tag"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fitness_classes": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::fitness-class.fitness-class",
+      "inversedBy": "tags"
+    },
+    "name": {
+      "type": "string",
+      "required": false,
+      "unique": true
+    },
+    "color": {
+      "type": "string"
+    }
+  }
+}
